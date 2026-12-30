@@ -1,0 +1,21 @@
+{
+  "name": "stiker-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.3.1",
+    "pino": "^10.4.0",
+    "@napi-rs/canvas": "^0.1.65",
+    "msedge-tts": "^2.0.0",
+    "qrcode": "^1.5.4",
+    "jsqr": "^1.4.0",
+    "tesseract.js": "^5.1.1",
+    "jimp": "^1.6.0"
+  }
+}
